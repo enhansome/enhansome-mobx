@@ -50,7 +50,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103222,
+                "stars": 103219,
                 "topics": [
                   "build-tools",
                   "react",
@@ -700,11 +700,11 @@
                     "id": 70107786,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T14:06:37Z",
-                    "open_issues": 4152,
+                    "last_commit": "2026-11-29T13:55:23Z",
+                    "open_issues": 4156,
                     "owner": "vercel",
                     "repo": "next.js",
-                    "stars": 143751,
+                    "stars": 143831,
                     "topics": [
                       "blog",
                       "browser",
@@ -1408,7 +1408,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103222,
+                "stars": 103219,
                 "topics": [
                   "build-tools",
                   "react",
@@ -2853,7 +2853,7 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-11-25T15:26:50Z",
-                    "open_issues": 100,
+                    "open_issues": 101,
                     "owner": "mobxjs",
                     "repo": "mobx-state-tree",
                     "stars": 7050,
@@ -3141,7 +3141,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:10:59.436Z",
+    "last_updated": "2026-11-29T14:13:52.147Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding MobX.",
