@@ -50,7 +50,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103215,
+                "stars": 103212,
                 "topics": [
                   "build-tools",
                   "react",
@@ -459,7 +459,7 @@
                     "open_issues": 19,
                     "owner": "async-labs",
                     "repo": "saas",
-                    "stars": 4536,
+                    "stars": 4535,
                     "topics": [
                       "aws-s3",
                       "aws-ses",
@@ -700,11 +700,11 @@
                     "id": 70107786,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T16:52:28Z",
-                    "open_issues": 4162,
+                    "last_commit": "2026-12-01T23:36:57Z",
+                    "open_issues": 4152,
                     "owner": "vercel",
                     "repo": "next.js",
-                    "stars": 143860,
+                    "stars": 143903,
                     "topics": [
                       "blog",
                       "browser",
@@ -1408,7 +1408,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103215,
+                "stars": 103212,
                 "topics": [
                   "build-tools",
                   "react",
@@ -2852,8 +2852,8 @@
                     "id": 67361566,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T15:26:50Z",
-                    "open_issues": 101,
+                    "last_commit": "2026-12-01T17:12:55Z",
+                    "open_issues": 99,
                     "owner": "mobxjs",
                     "repo": "mobx-state-tree",
                     "stars": 7050,
@@ -2883,11 +2883,11 @@
                     "id": 186887617,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-03T12:59:18Z",
+                    "last_commit": "2026-12-01T01:37:44Z",
                     "open_issues": 16,
                     "owner": "xaviergonz",
                     "repo": "mobx-keystone",
-                    "stars": 630,
+                    "stars": 634,
                     "topics": [
                       "data-trees",
                       "frp",
@@ -3141,7 +3141,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:53:55.735Z",
+    "last_updated": "2026-12-01T23:51:20.566Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding MobX.",
