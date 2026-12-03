@@ -50,7 +50,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103212,
+                "stars": 103207,
                 "topics": [
                   "build-tools",
                   "react",
@@ -103,7 +103,7 @@
                 "open_issues": 17,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28212,
+                "stars": 28210,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -130,7 +130,7 @@
                 "open_issues": 17,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28212,
+                "stars": 28210,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -288,7 +288,7 @@
                 "open_issues": 17,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28212,
+                "stars": 28210,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -324,7 +324,7 @@
                     "open_issues": 17,
                     "owner": "mobxjs",
                     "repo": "mobx",
-                    "stars": 28212,
+                    "stars": 28210,
                     "topics": [
                       "javascript",
                       "mobx",
@@ -386,7 +386,7 @@
                     "open_issues": 17,
                     "owner": "mobxjs",
                     "repo": "mobx",
-                    "stars": 28212,
+                    "stars": 28210,
                     "topics": [
                       "javascript",
                       "mobx",
@@ -700,11 +700,11 @@
                     "id": 70107786,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T23:36:57Z",
-                    "open_issues": 4152,
+                    "last_commit": "2026-12-03T04:23:24Z",
+                    "open_issues": 4171,
                     "owner": "vercel",
                     "repo": "next.js",
-                    "stars": 143903,
+                    "stars": 143933,
                     "topics": [
                       "blog",
                       "browser",
@@ -826,8 +826,8 @@
                     "id": 29806722,
                     "language": "C#",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T06:49:41Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-12-02T00:05:52Z",
+                    "open_issues": 14,
                     "owner": "AccountGo",
                     "repo": "accountgo",
                     "stars": 450,
@@ -927,7 +927,7 @@
                     "open_issues": 2,
                     "owner": "mobxjs",
                     "repo": "mobx-reactive2015-demo",
-                    "stars": 96,
+                    "stars": 95,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -1408,7 +1408,7 @@
                 "open_issues": 2406,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103212,
+                "stars": 103207,
                 "topics": [
                   "build-tools",
                   "react",
@@ -2856,7 +2856,7 @@
                     "open_issues": 99,
                     "owner": "mobxjs",
                     "repo": "mobx-state-tree",
-                    "stars": 7050,
+                    "stars": 7051,
                     "topics": [
                       "hacktoberfest",
                       "mobx",
@@ -3069,8 +3069,8 @@
                     "id": 80426034,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T17:32:51Z",
-                    "open_issues": 35,
+                    "last_commit": "2026-12-02T17:30:15Z",
+                    "open_issues": 33,
                     "owner": "CodeYellowBV",
                     "repo": "mobx-spine",
                     "stars": 31,
@@ -3141,7 +3141,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:51:20.566Z",
+    "last_updated": "2026-12-03T04:59:38.363Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding MobX.",
