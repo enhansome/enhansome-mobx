@@ -2,7 +2,7 @@
 
 ## Awesome MobX
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,646 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,917 | 🐛 101 | 📅 2026-09-02
 
 A collection of awesome things regarding MobX.
 
@@ -13,7 +13,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
 ### Key materials
 
 * How to use MobX with
-  [Create React App](https://github.com/facebookincubator/create-react-app) ⭐ 103,207 | 🐛 2,406 | 🌐 JavaScript | 📅 2025-02-15:
+  [Create React App](https://github.com/facebookincubator/create-react-app) ⭐ 103,171 | 🐛 2,403 | 🌐 JavaScript | 📅 2025-02-15:
   * Without ejecting, by using
     [react-app-rewired](https://github.com/timarney/react-app-rewired/tree/master/packages/react-app-rewire-mobx) ⚠️ Archived
   * Or,
@@ -57,8 +57,8 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 ### Official Resources
 
-* [GitHub Repo](https://github.com/mobxjs/mobx) ⭐ 28,210 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-26
-* [Release Notes](https://github.com/mobxjs/mobx/blob/master/CHANGELOG.md) ⭐ 28,210 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-26
+* [GitHub Repo](https://github.com/mobxjs/mobx) ⭐ 28,201 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-31
+* [Release Notes](https://github.com/mobxjs/mobx/blob/master/CHANGELOG.md) ⭐ 28,201 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-31
 * [Ten minute introduction to MobX and React](https://mobx.js.org/getting-started.html)
 * [Documentation](https://mobxjs.github.io/mobx/)
 * [Free Egghead.io course: Manage Complex State in React Apps with MobX](https://egghead.io/courses/manage-complex-state-in-react-apps-with-mobx)
@@ -69,7 +69,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 ### Development Tools
 
-* [Mobx-React-Devtools](https://github.com/mobxjs/mobx-react-devtools) ⭐ 1,220 | 🐛 18 | 🌐 JavaScript | 📅 2019-05-31 - deprecated for `mobx-react@^6`, `react@^16`
+* [Mobx-React-Devtools](https://github.com/mobxjs/mobx-react-devtools) ⭐ 1,219 | 🐛 18 | 🌐 JavaScript | 📅 2019-05-31 - deprecated for `mobx-react@^6`, `react@^16`
   * use MobX Chrome Devtools instead
 * [Mobx-RemoteDev](https://github.com/zalmoxisus/mobx-remotedev) ⭐ 330 | 🐛 22 | 🌐 JavaScript | 📅 2020-04-29, MobX Time Travel Debugging using the Redux Devtools Extension
 * [Delorean](https://github.com/BrascoJS/delorean) ⭐ 249 | 🐛 4 | 🌐 JavaScript | 📅 2020-03-08, A MobX-React Time Travel
@@ -82,7 +82,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 ### FAQ
 
-* [Importing store directly or pass as props?](https://github.com/mobxjs/mobx/issues/300) ⭐ 28,210 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-26
+* [Importing store directly or pass as props?](https://github.com/mobxjs/mobx/issues/300) ⭐ 28,201 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-31
 
 ### Publications
 
@@ -93,7 +93,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
 #### Videos
 
 * [Understanding MobX versus Redux](https://www.youtube.com/watch?v=83v8cdvGfeA)
-  (related thread: <https://github.com/mobxjs/mobx/issues/199> ⭐ 28,210 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-26)
+  (related thread: <https://github.com/mobxjs/mobx/issues/199> ⭐ 28,201 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-31)
 * [Free Egghead.io course: Manage Complex State in React Apps with MobX](https://egghead.io/courses/manage-complex-state-in-react-apps-with-mobx)
 * LearnCode.academy MobX tutorial
   [Part I: MobX + React is AWESOME (7m)](https://www.youtube.com/watch?v=_q50BXqkAfI)
@@ -181,7 +181,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 #### Blogs
 
-* [Understanding MobX and when to use it (Github issue)](https://github.com/mobxjs/mobx/issues/199) ⭐ 28,210 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-26
+* [Understanding MobX and when to use it (Github issue)](https://github.com/mobxjs/mobx/issues/199) ⭐ 28,201 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-31
 * [Automagically manage React forms state and automatic validation with MobX](https://medium.com/@foxhound87/automagically-manage-react-forms-state-with-mobx-and-automatic-validation-2b00a32b9769)
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
 * [Optimising React rendering - tips to optimise rendering of a set of elements in React](https://medium.com/@lavrton/how-to-optimise-rendering-of-a-set-of-elements-in-react-ad01f5b161ae#.ijw98ktg5)
@@ -269,12 +269,12 @@ Your contributions and suggestions are heartily welcome. =^.^=
 #### Public projects using MobX
 
 * [React-Game-Kit](https://github.com/FormidableLabs/react-game-kit) ⚠️ Archived
-* [SaaS Boilerplate](https://github.com/async-labs/saas) ⭐ 4,535 | 🐛 19 | 🌐 TypeScript | 📅 2025-03-21 - Open source boilerplate app to build your own SaaS product.
+* [SaaS Boilerplate](https://github.com/async-labs/saas) ⭐ 4,538 | 🐛 19 | 🌐 TypeScript | 📅 2025-03-21 - Open source boilerplate app to build your own SaaS product.
 * [PokemonGo webspoof](https://github.com/iam4x/pokemongo-webspoof/) ⚠️ Archived Play
   PokemonGo on your Mac
-* [Angular Tree Component](https://github.com/500tech/angular-tree-component) ⭐ 1,098 | 🐛 131 | 🌐 TypeScript | 📅 2024-07-17 - Angular Tree Component using MobX for managing the tree state
+* [Angular Tree Component](https://github.com/500tech/angular-tree-component) ⭐ 1,097 | 🐛 131 | 🌐 TypeScript | 📅 2024-07-17 - Angular Tree Component using MobX for managing the tree state
 * SoundCloud Client in React + MobX:
-  [Source](https://github.com/rwieruch/favesound-mobx) ⭐ 520 | 🐛 3 | 🌐 JavaScript | 📅 2018-10-25 and
+  [Source](https://github.com/rwieruch/favesound-mobx) ⭐ 519 | 🐛 3 | 🌐 JavaScript | 📅 2018-10-25 and
   [Live](http://www.favesound.de/)
 * [Google Play Music Desktop Remote](https://github.com/GPMDP/google-play-music-desktop-remote) ⭐ 193 | 🐛 14 | 🌐 JavaScript | 📅 2020-07-27
   A React-Native app for remote controlling Google Play Music Desktop: MobX +
@@ -298,33 +298,33 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 #### Example projects
 
-* [Next.js with MobX](https://github.com/zeit/next.js/tree/master/examples/with-mobx) ⭐ 143,933 | 🐛 4,171 | 🌐 JavaScript | 📅 2026-12-03
+* [Next.js with MobX](https://github.com/zeit/next.js/tree/master/examples/with-mobx) ⭐ 144,255 | 🐛 4,445 | 🌐 JavaScript | 📅 2027-01-02
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
 * [Flux challenge, implemeted with MobX](https://github.com/staltz/flux-challenge/tree/master/submissions/mweststrate) ⚠️ Archived
 * [React MobX RealWorld example app](https://github.com/gothinkster/react-mobx-realworld-example-app) ⚠️ Archived
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
 * [Server Side Api Mocking made easy with UI](https://github.com/Raathigesh/Atmo) ⭐ 812 | 🐛 5 | 🌐 TypeScript | 📅 2021-05-31
-* [TodoMVC application, including Server Side Rendering](https://github.com/mobxjs/mobx-react-todomvc) ⭐ 498 | 🐛 2 | 🌐 JavaScript | 📅 2021-10-09
+* [TodoMVC application, including Server Side Rendering](https://github.com/mobxjs/mobx-react-todomvc) ⭐ 496 | 🐛 2 | 🌐 JavaScript | 📅 2021-10-09
 * Accounting System built in ASP.NET MVC, ReactJS, MobX
   [Demo](http://www.accountgo.ph/)
-  [Source](https://github.com/AccountGo/accountgo) ⭐ 450 | 🐛 14 | 🌐 C# | 📅 2026-12-02
+  [Source](https://github.com/AccountGo/accountgo) ⭐ 454 | 🐛 5 | 🌐 C# | 📅 2027-01-01
 * [Simple ES5 MobX examples](https://github.com/mattruby/mobx-examples) ⭐ 286 | 🐛 6 | 📅 2026-02-13 Bite
   sized MobX examples all setup to run in jsFiddle.
 * [A social mobile messaging marketplace app using React Native, Firebase, Mobx, CodePush, OneSignal](https://jsapp.me/a-social-mobile-messaging-marketplace-app-using-react-native-firebase-mobx-codepush-onesignal-fad105e70fc1)
   (code available on
-  [GitHub](https://github.com/jsappme/react-native-firebase-starter) ⭐ 285 | 🐛 4 | 🌐 JavaScript | 📅 2021-04-19)
+  [GitHub](https://github.com/jsappme/react-native-firebase-starter) ⭐ 284 | 🐛 4 | 🌐 JavaScript | 📅 2021-04-19)
 * [Example with Server Side Rendering](https://github.com/kuuup/mobx-ssr-example) ⚠️ Archived
 * [Simple drag and drop application. Also provides time travelling](https://github.com/mobxjs/mobx-reactive2015-demo) ⭐ 95 | 🐛 2 | 🌐 JavaScript | 📅 2016-08-16
 * [Contacts MVC app with Typescript, routing etc.](https://github.com/contacts-mvc/mobx-react-typescript) ⭐ 94 | 🐛 2 | 🌐 TypeScript | 📅 2018-01-12
-* [Architecture for a very light MobX project](https://github.com/danieldunderfelt/mobx-app) ⭐ 87 | 🐛 0 | 🌐 JavaScript | 📅 2018-07-14
+* [Architecture for a very light MobX project](https://github.com/danieldunderfelt/mobx-app) ⭐ 88 | 🐛 0 | 🌐 JavaScript | 📅 2018-07-14
 * The
   [ports of the *Notes* and *Kanban* examples](https://github.com/survivejs/mobx-demo) ⭐ 82 | 🐛 0 | 🌐 JavaScript | 📅 2017-08-07
   from the book "SurviveJS - Webpack and React" to MobX.
 * SoundCloud client, in MobX and React:
   [React-MobX-SoundCloud](https://github.com/rwieruch/react-mobx-soundcloud) ⭐ 76 | 🐛 2 | 🌐 JavaScript | 📅 2018-10-25
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
-* [Contact list application (simple data fetching, routing, complex components, material UI)](https://github.com/mobxjs/mobx-contacts-list) ⭐ 75 | 🐛 1 | 🌐 JavaScript | 📅 2016-11-19
-* [A multiplayer card game built using socket.io, nodejs, typescript, react, mobx](https://github.com/shanmugharajk/react-card-game) ⭐ 66 | 🐛 2 | 🌐 TypeScript | 📅 2025-02-13
+* [Contact list application (simple data fetching, routing, complex components, material UI)](https://github.com/mobxjs/mobx-contacts-list) ⭐ 74 | 🐛 1 | 🌐 JavaScript | 📅 2016-11-19
+* [A multiplayer card game built using socket.io, nodejs, typescript, react, mobx](https://github.com/shanmugharajk/react-card-game) ⭐ 65 | 🐛 2 | 🌐 TypeScript | 📅 2025-02-13
 * [Mortgage overpayment calculator using React with MobX](https://github.com/paulhoughton/mortgage-mobx) ⭐ 62 | 🐛 0 | 🌐 JavaScript | 📅 2017-10-29
 * [Easy MobX example with React, MobX, Cosmic JS, shorti](https://github.com/tonyspiro/easy-mobx-example) ⭐ 43 | 🐛 0 | 🌐 JavaScript | 📅 2016-07-13
 * [TypeScript example graphics editor: baltar](https://github.com/danielearwicker/baltar) ⭐ 43 | 🐛 0 | 🌐 TypeScript | 📅 2017-02-14
@@ -360,13 +360,13 @@ Your contributions and suggestions are heartily welcome. =^.^=
 ### Boilerplates
 
 * [custom-react-scripts](https://www.npmjs.com/package/custom-react-scripts) for
-  [create-react-app](https://github.com/facebookincubator/create-react-app) ⭐ 103,207 | 🐛 2,406 | 🌐 JavaScript | 📅 2025-02-15 that
+  [create-react-app](https://github.com/facebookincubator/create-react-app) ⭐ 103,171 | 🐛 2,403 | 🌐 JavaScript | 📅 2025-02-15 that
   enables using decorators; add `REACT_APP_DECORATORS=true` to `.env` to enable
   decorators.
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
-* [React, Babel, Webpack](https://github.com/mweststrate/react-mobservable-boilerplate) ⭐ 880 | 🐛 1 | 🌐 JavaScript | 📅 2019-11-27
-* [React, React-Router 4, MobX and Webpack 2-boilerplate with async routes](https://github.com/mhaagens/react-mobx-react-router4-boilerplate) ⭐ 555 | 🐛 7 | 🌐 JavaScript | 📅 2019-11-17
-* [react-mobx-react-router4-boilerplate](https://github.com/mhaagens/react-mobx-react-router4-boilerplate) ⭐ 555 | 🐛 7 | 🌐 JavaScript | 📅 2019-11-17
+* [React, Babel, Webpack](https://github.com/mweststrate/react-mobservable-boilerplate) ⭐ 879 | 🐛 1 | 🌐 JavaScript | 📅 2019-11-27
+* [React, React-Router 4, MobX and Webpack 2-boilerplate with async routes](https://github.com/mhaagens/react-mobx-react-router4-boilerplate) ⭐ 554 | 🐛 7 | 🌐 JavaScript | 📅 2019-11-17
+* [react-mobx-react-router4-boilerplate](https://github.com/mhaagens/react-mobx-react-router4-boilerplate) ⭐ 554 | 🐛 7 | 🌐 JavaScript | 📅 2019-11-17
   React MobX React-Router 4 Boilerplate
 * [ng2-mobx](https://github.com/500tech/ng2-mobx) ⭐ 479 | 🐛 10 | 🌐 TypeScript | 📅 2024-12-09 MobX connector for Angular
   (aka Angular 2+) ([npm](https://www.npmjs.com/package/ng2-mobx))
@@ -377,16 +377,16 @@ Your contributions and suggestions are heartily welcome. =^.^=
   A boilerplate with Webpack 2 and Typescript 2, including TodoMVC example
 * [Typescript React With Mobx Starter](https://github.com/YDJ-FE/ts-react-webpack) ⭐ 363 | 🐛 4 | 🌐 TypeScript | 📅 2023-01-27
   a starter-template with typescript, react, mobx, antd and webpack.
-* [mobx-starter](https://github.com/nightwolfz/mobx-starter) ⭐ 279 | 🐛 4 | 🌐 JavaScript | 📅 2020-03-08: Starting base for
+* [mobx-starter](https://github.com/nightwolfz/mobx-starter) ⭐ 278 | 🐛 4 | 🌐 JavaScript | 📅 2020-03-08: Starting base for
   a mobx react project with optional isomorphism. MongoDB auth & sessions, hot
   reload, react-router
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
-* [koa-mobx-react-starter](https://github.com/lostpebble/koa-mobx-react-starter) ⭐ 100 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-24
+* [koa-mobx-react-starter](https://github.com/lostpebble/koa-mobx-react-starter) ⭐ 99 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-24
   A straightforward starter for Node javascript web projects. Using Koa, MobX,
   Pug and ReactJS (with universal / isomorphic server rendering)
 * [React + React Router 4 + MobX + i18n](https://github.com/alexvcasillas/react-mobx-router) ⭐ 90 | 🐛 26 | 🌐 JavaScript | 📅 2023-01-03
   React Create App with React Router and MobX and Internationalization
-* [mobx-isomorphic-starter](https://github.com/Xerios/mobx-isomorphic-starter) ⭐ 62 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-07
+* [mobx-isomorphic-starter](https://github.com/Xerios/mobx-isomorphic-starter) ⭐ 61 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-07
   Clean isomorphic starter-kit using Mobx + React + React-router + Webpack
 * [modular-mobx-boilerplate](https://github.com/code-shoily/modular-mobx-boilerplate) ⭐ 38 | 🐛 0 | 🌐 JavaScript | 📅 2017-07-08
   This is a boilerplate for developing with React + MobX. It uses a modular
@@ -402,15 +402,15 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 * [MobX react bindings](https://github.com/mobxjs/mobx-react) ⚠️ Archived
 * [MobX react bindings with Hooks support](https://github.com/mobxjs/mobx-react-lite) ⚠️ Archived
-* [mobx-utils](https://github.com/mobxjs/mobx-utils) ⭐ 1,219 | 🐛 39 | 🌐 TypeScript | 📅 2025-06-25 Utility belt for MobX with
+* [mobx-utils](https://github.com/mobxjs/mobx-utils) ⭐ 1,218 | 🐛 40 | 🌐 TypeScript | 📅 2025-06-25 Utility belt for MobX with
   several common patterns, like subscribing to external resources, converting
   promises etc.
   ![staff pick](https://img.shields.io/badge/-MobX%20Staff%20Pick-orange.svg)
-* [serializr](https://github.com/mobxjs/serializr) ⭐ 777 | 🐛 42 | 🌐 TypeScript | 📅 2025-04-26 Small library to
+* [serializr](https://github.com/mobxjs/serializr) ⭐ 777 | 🐛 43 | 🌐 TypeScript | 📅 2025-04-26 Small library to
   (de)serialize complex object graphs to JSON.
-* [mobx-persist](https://github.com/pinqy520/mobx-persist) ⭐ 551 | 🐛 44 | 🌐 TypeScript | 📅 2020-12-19 create and persist
+* [mobx-persist](https://github.com/pinqy520/mobx-persist) ⭐ 551 | 🐛 43 | 🌐 TypeScript | 📅 2020-12-19 create and persist
   mobx stores
-* [mobx-router](https://github.com/kitze/mobx-router) ⭐ 505 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-27 A simple router for MobX
+* [mobx-router](https://github.com/kitze/mobx-router) ⭐ 505 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-25 A simple router for MobX
   apps
 * [mobx-vue](https://github.com/mobxjs/mobx-vue) ⭐ 476 | 🐛 22 | 🌐 TypeScript | 📅 2023-03-02 - Vue bindings for MobX
 * [firestorter](https://github.com/IjzerenHein/firestorter) ⭐ 376 | 🐛 22 | 🌐 TypeScript | 📅 2025-02-07 Use Firestore
@@ -433,7 +433,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
 * [MobX preact bindings](https://github.com/philmander/mobx-preact) ⭐ 127 | 🐛 6 | 🌐 JavaScript | 📅 2020-07-13
 * [offramp](https://github.com/elefanty/offramp) ⭐ 112 | 🐛 0 | 🌐 JavaScript | 📅 2017-04-03 Simple routing for your single
   page applications
-* [mobx-app](https://github.com/danieldunderfelt/mobx-app) ⭐ 87 | 🐛 0 | 🌐 JavaScript | 📅 2018-07-14 A functional
+* [mobx-app](https://github.com/danieldunderfelt/mobx-app) ⭐ 88 | 🐛 0 | 🌐 JavaScript | 📅 2018-07-14 A functional
   structure for mobx
 * [mobx-firebase-store](https://github.com/nyura123/mobx-firebase-store) ⭐ 70 | 🐛 1 | 🌐 JavaScript | 📅 2017-05-27
   Subscribe MobX observables to firebase
@@ -447,7 +447,7 @@ Your contributions and suggestions are heartily welcome. =^.^=
   React HOC with mediaqueries for responsive layout.
 * [mobx-react-intl](https://github.com/Sqooba/mobx-react-intl) ⚠️ Archived
   Internationalization store and provider for
-  [react-intl](https://github.com/yahoo/react-intl) ⭐ 14,761 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-03
+  [react-intl](https://github.com/yahoo/react-intl) ⭐ 14,776 | 🐛 15 | 🌐 TypeScript | 📅 2027-01-02
 * [mobx-cache](https://github.com/mdebbar/mobx-cache) ⭐ 26 | 🐛 0 | 🌐 JavaScript | 📅 2016-09-13 An observable data cache
   with MobX
 * [mobx-input](https://github.com/tomaash/mobx-input) ⭐ 23 | 🐛 3 | 🌐 JavaScript | 📅 2018-05-23 Form validation for MobX
@@ -499,21 +499,21 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 #### Model libraries
 
-* [mobx-state-tree](https://github.com/mobxjs/mobx-state-tree/) ⭐ 7,051 | 🐛 99 | 🌐 TypeScript | 📅 2026-12-01 Opinionated,
+* [mobx-state-tree](https://github.com/mobxjs/mobx-state-tree/) ⭐ 7,048 | 🐛 108 | 🌐 TypeScript | 📅 2026-12-18 Opinionated,
   transactional, MobX powered state container
-* [mobx-keystone](https://github.com/xaviergonz/mobx-keystone) ⭐ 634 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-01 Opinionated, transactional, MobX powered state container with first-class Typescript support
-* [mmlpx](https://github.com/mmlpxjs/mmlpx) ⭐ 180 | 🐛 20 | 🌐 TypeScript | 📅 2022-12-07 A generic mobx model layer paradigm which support di and time travelling out of box
+* [mobx-keystone](https://github.com/xaviergonz/mobx-keystone) ⭐ 634 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-30 Opinionated, transactional, MobX powered state container with first-class Typescript support
+* [mmlpx](https://github.com/mmlpxjs/mmlpx) ⭐ 179 | 🐛 20 | 🌐 TypeScript | 📅 2022-12-07 A generic mobx model layer paradigm which support di and time travelling out of box
 * [libx](https://github.com/jeffijoe/libx) ⭐ 104 | 🐛 7 | 🌐 TypeScript | 📅 2024-10-05 Collection + Model infrastructure for
   MobX applications
 * [json-mobx](https://github.com/danielearwicker/json-mobx) ⭐ 84 | 🐛 3 | 🌐 TypeScript | 📅 2019-02-06 Simple undo/redo and
   persistence for MobX
-* [mobx-model](https://github.com/ikido/mobx-model) ⭐ 55 | 🐛 18 | 🌐 JavaScript | 📅 2020-09-25 Simplify mobx data stores
+* [mobx-model](https://github.com/ikido/mobx-model) ⭐ 54 | 🐛 18 | 🌐 JavaScript | 📅 2020-09-25 Simplify mobx data stores
   that mimic backend models
 * [mobx-jsonapi-store](https://github.com/infinum/mobx-jsonapi-store/) ⚠️ Archived JSON API
   specific data store
 * [mobx-collection-store](https://github.com/infinum/mobx-collection-store/) ⚠️ Archived
   Data collection store for MobX
-* [mobx-spine](https://github.com/CodeYellowBV/mobx-spine) ⭐ 31 | 🐛 33 | 🌐 JavaScript | 📅 2026-12-02 MobX with support for models, relations and an external API
+* [mobx-spine](https://github.com/CodeYellowBV/mobx-spine) ⭐ 31 | 🐛 34 | 🌐 JavaScript | 📅 2026-12-22 MobX with support for models, relations and an external API
 * [openui5-mobx-model](https://github.com/geekflyer/openui5-mobx-model) ⭐ 26 | 🐛 0 | 🌐 JavaScript | 📅 2019-01-28 SAP
   OpenUI5 bindings for MobX, with an added
   [in-depth article on the project](https://blogs.sap.com/2017/01/30/advanced-state-management-in-sapui5-via-mobx/?utm_source=dlvr.it\&utm_medium=twitter)
@@ -532,4 +532,4 @@ Your contributions and suggestions are heartily welcome. =^.^=
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

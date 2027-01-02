@@ -26,7 +26,7 @@
                     "open_issues": 18,
                     "owner": "timarney",
                     "repo": "react-app-rewired",
-                    "stars": 9833,
+                    "stars": 9829,
                     "topics": [
                       "config",
                       "create-react-app",
@@ -47,10 +47,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2025-02-15T01:32:11Z",
-                "open_issues": 2406,
+                "open_issues": 2403,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103207,
+                "stars": 103171,
                 "topics": [
                   "build-tools",
                   "react",
@@ -99,11 +99,11 @@
                 "id": 32215970,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T20:02:49Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-31T08:10:12Z",
+                "open_issues": 39,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28210,
+                "stars": 28201,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -126,11 +126,11 @@
                 "id": 32215970,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T20:02:49Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-31T08:10:12Z",
+                "open_issues": 39,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28210,
+                "stars": 28201,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -164,7 +164,7 @@
                 "open_issues": 18,
                 "owner": "mobxjs",
                 "repo": "mobx-react-devtools",
-                "stars": 1220,
+                "stars": 1219,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:26:22.136Z"
@@ -284,11 +284,11 @@
                 "id": 32215970,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-26T20:02:49Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-31T08:10:12Z",
+                "open_issues": 39,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28210,
+                "stars": 28201,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -320,11 +320,11 @@
                     "id": 32215970,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T20:02:49Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-12-31T08:10:12Z",
+                    "open_issues": 39,
                     "owner": "mobxjs",
                     "repo": "mobx",
-                    "stars": 28210,
+                    "stars": 28201,
                     "topics": [
                       "javascript",
                       "mobx",
@@ -382,11 +382,11 @@
                     "id": 32215970,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T20:02:49Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-12-31T08:10:12Z",
+                    "open_issues": 39,
                     "owner": "mobxjs",
                     "repo": "mobx",
-                    "stars": 28210,
+                    "stars": 28201,
                     "topics": [
                       "javascript",
                       "mobx",
@@ -427,7 +427,7 @@
                     "open_issues": 28,
                     "owner": "FormidableLabs",
                     "repo": "react-game-kit",
-                    "stars": 4599,
+                    "stars": 4597,
                     "topics": [
                       "component-tree",
                       "game",
@@ -459,7 +459,7 @@
                     "open_issues": 19,
                     "owner": "async-labs",
                     "repo": "saas",
-                    "stars": 4535,
+                    "stars": 4538,
                     "topics": [
                       "aws-s3",
                       "aws-ses",
@@ -499,7 +499,7 @@
                     "open_issues": 145,
                     "owner": "iam4x",
                     "repo": "pokemongo-webspoof",
-                    "stars": 2122,
+                    "stars": 2119,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -520,7 +520,7 @@
                     "open_issues": 131,
                     "owner": "CirclonGroup",
                     "repo": "angular-tree-component",
-                    "stars": 1098,
+                    "stars": 1097,
                     "topics": [
                       "angular",
                       "angular2",
@@ -558,7 +558,7 @@
                     "open_issues": 3,
                     "owner": "rwieruch",
                     "repo": "favesound-mobx",
-                    "stars": 520,
+                    "stars": 519,
                     "topics": [
                       "demo",
                       "mobx",
@@ -700,11 +700,11 @@
                     "id": 70107786,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-03T04:23:24Z",
-                    "open_issues": 4171,
+                    "last_commit": "2027-01-02T09:58:49Z",
+                    "open_issues": 4445,
                     "owner": "vercel",
                     "repo": "next.js",
-                    "stars": 143933,
+                    "stars": 144255,
                     "topics": [
                       "blog",
                       "browser",
@@ -761,7 +761,7 @@
                     "open_issues": 34,
                     "owner": "gothinkster",
                     "repo": "react-mobx-realworld-example-app",
-                    "stars": 1238,
+                    "stars": 1237,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -809,7 +809,7 @@
                     "open_issues": 2,
                     "owner": "mobxjs",
                     "repo": "mobx-react-todomvc",
-                    "stars": 498,
+                    "stars": 496,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -826,11 +826,11 @@
                     "id": 29806722,
                     "language": "C#",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-12-02T00:05:52Z",
-                    "open_issues": 14,
+                    "last_commit": "2027-01-01T23:47:51Z",
+                    "open_issues": 5,
                     "owner": "AccountGo",
                     "repo": "accountgo",
-                    "stars": 450,
+                    "stars": 454,
                     "topics": [
                       "accounting",
                       "cloudflare-workers",
@@ -879,7 +879,7 @@
                     "open_issues": 4,
                     "owner": "herve76",
                     "repo": "react-native-firebase-starter",
-                    "stars": 285,
+                    "stars": 284,
                     "topics": [
                       "codepush",
                       "firebase",
@@ -906,7 +906,7 @@
                     "open_issues": 0,
                     "owner": "kuuup",
                     "repo": "mobx-ssr-example",
-                    "stars": 120,
+                    "stars": 119,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -969,7 +969,7 @@
                     "open_issues": 0,
                     "owner": "danieldunderfelt",
                     "repo": "mobx-app",
-                    "stars": 87,
+                    "stars": 88,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -1038,7 +1038,7 @@
                     "open_issues": 1,
                     "owner": "mobxjs",
                     "repo": "mobx-contacts-list",
-                    "stars": 75,
+                    "stars": 74,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -1059,7 +1059,7 @@
                     "open_issues": 2,
                     "owner": "shanmugharajk",
                     "repo": "react-card-game",
-                    "stars": 66,
+                    "stars": 65,
                     "topics": [
                       "game",
                       "mobx",
@@ -1405,10 +1405,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2025-02-15T01:32:11Z",
-                "open_issues": 2406,
+                "open_issues": 2403,
                 "owner": "react",
                 "repo": "create-react-app",
-                "stars": 103207,
+                "stars": 103171,
                 "topics": [
                   "build-tools",
                   "react",
@@ -1433,7 +1433,7 @@
                 "open_issues": 1,
                 "owner": "mobxjs",
                 "repo": "mobx-react-boilerplate",
-                "stars": 880,
+                "stars": 879,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:26:22.136Z"
@@ -1454,7 +1454,7 @@
                 "open_issues": 7,
                 "owner": "mhaagens",
                 "repo": "react-mobx-react-router4-boilerplate",
-                "stars": 555,
+                "stars": 554,
                 "topics": [
                   "async",
                   "boilerplate",
@@ -1482,7 +1482,7 @@
                 "open_issues": 7,
                 "owner": "mhaagens",
                 "repo": "react-mobx-react-router4-boilerplate",
-                "stars": 555,
+                "stars": 554,
                 "topics": [
                   "async",
                   "boilerplate",
@@ -1670,7 +1670,7 @@
                 "open_issues": 4,
                 "owner": "nightwolfz",
                 "repo": "mobx-starter",
-                "stars": 279,
+                "stars": 278,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:26:22.136Z"
@@ -1691,7 +1691,7 @@
                 "open_issues": 1,
                 "owner": "lostpebble",
                 "repo": "koa-mobx-react-starter",
-                "stars": 100,
+                "stars": 99,
                 "topics": [
                   "babel",
                   "javascript",
@@ -1753,7 +1753,7 @@
                 "open_issues": 0,
                 "owner": "Xerios",
                 "repo": "mobx-isomorphic-starter",
-                "stars": 62,
+                "stars": 61,
                 "topics": [
                   "isomorphic-components",
                   "mobx",
@@ -1894,7 +1894,7 @@
                 "open_issues": 0,
                 "owner": "mobxjs",
                 "repo": "mobx-react",
-                "stars": 4810,
+                "stars": 4805,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -1944,10 +1944,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2025-06-25T08:58:44Z",
-                "open_issues": 39,
+                "open_issues": 40,
                 "owner": "mobxjs",
                 "repo": "mobx-utils",
-                "stars": 1219,
+                "stars": 1218,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:26:22.136Z"
@@ -1965,7 +1965,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2025-04-26T08:23:51Z",
-                "open_issues": 42,
+                "open_issues": 43,
                 "owner": "mobxjs",
                 "repo": "serializr",
                 "stars": 777,
@@ -1986,7 +1986,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2020-12-19T20:29:14Z",
-                "open_issues": 44,
+                "open_issues": 43,
                 "owner": "pinqy520",
                 "repo": "mobx-persist",
                 "stars": 551,
@@ -2012,8 +2012,8 @@
                 "id": 68822229,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-27T15:54:53Z",
-                "open_issues": 20,
+                "last_commit": "2026-12-25T02:58:32Z",
+                "open_issues": 15,
                 "owner": "kitze",
                 "repo": "mobx-router",
                 "stars": 505,
@@ -2322,7 +2322,7 @@
                 "open_issues": 0,
                 "owner": "danieldunderfelt",
                 "repo": "mobx-app",
-                "stars": 87,
+                "stars": 88,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:26:22.136Z"
@@ -2852,11 +2852,11 @@
                     "id": 67361566,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T17:12:55Z",
-                    "open_issues": 99,
+                    "last_commit": "2026-12-18T15:32:14Z",
+                    "open_issues": 108,
                     "owner": "mobxjs",
                     "repo": "mobx-state-tree",
-                    "stars": 7051,
+                    "stars": 7048,
                     "topics": [
                       "hacktoberfest",
                       "mobx",
@@ -2883,8 +2883,8 @@
                     "id": 186887617,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T01:37:44Z",
-                    "open_issues": 16,
+                    "last_commit": "2026-12-30T00:54:06Z",
+                    "open_issues": 17,
                     "owner": "xaviergonz",
                     "repo": "mobx-keystone",
                     "stars": 634,
@@ -2921,7 +2921,7 @@
                     "open_issues": 20,
                     "owner": "mmlpxjs",
                     "repo": "mmlpx",
-                    "stars": 180,
+                    "stars": 179,
                     "topics": [
                       "architecture",
                       "layers",
@@ -2998,7 +2998,7 @@
                     "open_issues": 18,
                     "owner": "wearevolt",
                     "repo": "mobx-model",
-                    "stars": 55,
+                    "stars": 54,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:26:22.136Z"
@@ -3069,8 +3069,8 @@
                     "id": 80426034,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-02T17:30:15Z",
-                    "open_issues": 33,
+                    "last_commit": "2026-12-22T13:40:47Z",
+                    "open_issues": 34,
                     "owner": "CodeYellowBV",
                     "repo": "mobx-spine",
                     "stars": 31,
@@ -3141,7 +3141,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T04:59:38.363Z",
+    "last_updated": "2027-01-02T12:20:18.461Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding MobX.",
@@ -3153,7 +3153,7 @@
       "open_issues": 13,
       "owner": "mobxjs",
       "repo": "awesome-mobx",
-      "stars": 2182,
+      "stars": 2179,
       "topics": []
     },
     "original_repository_sha": "f26a346f90489958cf19c8cde8020e75a622bada",
